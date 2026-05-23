@@ -4,12 +4,15 @@ import java.util.Random;
 public class Main
 {
     public static void main(String[] args) {
-        int n = 3;
-        int num = procedure(n);
-        System.out.println(num);
+        int n = 1; //change n to any number to verify with solution
+        int procedureOutput = procedure(n);
+        
+
+        System.out.println("prime(" + n + ") returns " + prime(n));
+        System.out.println("procedure(" + n + ") produces " + procedureOutput);
     }
 
-    // function from test
+    // function i wrote, identical to test
     public static int procedure(int n) {
         int num;
         if (n == 0) {
@@ -53,5 +56,5 @@ public class Main
         }
         return true;
     }
-    
+
 }
